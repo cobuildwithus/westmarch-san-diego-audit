@@ -1,0 +1,61 @@
+{
+  "id": "n_01m9h2ya3w0fpac0vt2jmfevq6",
+  "parent": "san-diego-audit",
+  "kind": "result",
+  "title": "San Diego Ariba goods & services contracts: full ceiling overrun audit ($51.47M across 34 contracts) and $129.15M in blank-vendor payee gaps",
+  "shortLabel": "Ariba overruns & blank payees",
+  "claimedState": "supported",
+  "scope": {
+    "unit": "ariba_parent_contracts",
+    "checked": 1552,
+    "total": 1552,
+    "populationId": "san-diego-goods-and-services-contract-spend",
+    "disjoint": true
+  },
+  "targets": [
+    "uri:sandiego-datasd:goods_and_services_contract_spend"
+  ],
+  "tags": [
+    "civic-audit",
+    "san-diego",
+    "procurement",
+    "contract-overruns",
+    "payee-traceability"
+  ],
+  "run": {
+    "cmd": [
+      "python3",
+      "-I",
+      "/work/run.py"
+    ],
+    "image": "python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64"
+  },
+  "artifactMeta": {
+    "primaryMediaType": "application/json",
+    "codePath": "run.py",
+    "plotUri": "overruns-and-payees.svg",
+    "handoff": {
+      "target": "uri:sandiego-datasd:goods_and_services_contract_spend",
+      "cheapestTest": "Request City Council ordinances/amendment logs for C265, C303, C67, C189, C104, and C706 under CA-PRR, and join PO-level payees for blank-vendor pools C1826 and C2818.",
+      "killCondition": "Documented City Council approvals authorizing the full billed spend on the overrun contracts and complete PO-level payee disclosure for all 14 blank-vendor parent contracts.",
+      "status": "ready"
+    }
+  },
+  "meta": {
+    "totalContracts": 1552,
+    "totalAuthorizedUsd": 7218871528.07,
+    "totalSpentUsd": 3975796117.36,
+    "overrunContracts": 34,
+    "overrunTotalUsd": 51473266.75,
+    "priorFiveLeadsOverrunUsd": 38092268.65,
+    "newlySurfacedOverrunsCount": 29,
+    "newlySurfacedOverrunUsd": 13380998.1,
+    "blankVendorContracts": 14,
+    "blankVendorAuthorizedUsd": 129146536.0,
+    "blankVendorSpentUsd": 29494449.57,
+    "blankDepartmentContracts": 4,
+    "zeroSpendDormantContracts": 163,
+    "resultJsonSha256": "71d0d5938d8554d1553e3d615766675469c896dcf42c42f9029f3a7ea68306c2",
+    "chartSvgSha256": "c5696aeddb7ed8a9dd5ca764267d33ac8bb4bb1aaace46f5e68c613d3d583056"
+  }
+}
