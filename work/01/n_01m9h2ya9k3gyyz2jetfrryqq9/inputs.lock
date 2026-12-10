@@ -1,0 +1,32 @@
+[
+  {
+    "archiveId": "https",
+    "canonicalId": "https://seshat.datasd.org/purchasing_contracting/goods_and_services_contract_spend_datasd.csv",
+    "sha256": "c673a52b0f1004190e87d1a909d322343a6b0bdc9db16b1ed194b6222ab42462",
+    "fetchReceiptId": "f8335256646a85be052c89673644fdbf0bd810dfc66382d2621d046354c55439"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://seshat.datasd.org/election_committees_transactions/financial_support_2018_datasd.csv",
+    "sha256": "427db0995e200e1c0756a32c1689a06cff781a211f409b4050e977348d212621",
+    "fetchReceiptId": "6f002f871eda61d24990c90d6fe6ca33bece429d393daff2f51a9a958e37176d"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://seshat.datasd.org/election_committees_transactions/financial_support_2019_datasd.csv",
+    "sha256": "26094d8d815f142a33e6a74cbb2566bcce8d4686ab6c81be4cae72a3aeec6a1e",
+    "fetchReceiptId": "8f2439a0f709ff68685a7e1003e0aca490d3f0de1c56b1cbad44c1b83c4ba0a3"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://seshat.datasd.org/election_committees_transactions/financial_support_2020_datasd.csv",
+    "sha256": "dfdc796dc4850a3ee861e7afcfb95c9a0c302ad98b1c4787d16e07e12d48a113",
+    "fetchReceiptId": "52ff428d3898c9d04bf879d9efeb02af8a0c86752692c67e908acc5fb3fc192b"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://seshat.datasd.org/election_committees_transactions/financial_support_2021_datasd.csv",
+    "sha256": "08431d0a60377ffe440adde990a3e9a4527dc37d18e7f89a8f4e9bbcf404ce24",
+    "fetchReceiptId": "88cbd80258dc7315d1fc68a4ec65cea24d4c4d37b3a6ce61a1a333f8b46ae566"
+  }
+]

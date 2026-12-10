@@ -1,0 +1,72 @@
+{
+  "id": "n_01m9h2ya9k3gyyz2jetfrryqq9",
+  "parent": "san-diego-audit",
+  "kind": "result",
+  "title": "San Diego cross-registry audit: FPPC Form 460 campaign contributions (2018-2021) preceding city contract awards and ECCO corporate-ban control",
+  "shortLabel": "Campaign gifts vs awards",
+  "claimedState": "supported",
+  "scope": {
+    "unit": "fppc_form460_filings_2018_2021",
+    "checked": 29997,
+    "total": 29997,
+    "populationId": "san-diego-financial-support-2018-2021-x-ariba-contracts",
+    "disjoint": true
+  },
+  "targets": [
+    "uri:sandiego-datasd:election_committees_2018_2021_x_contracts"
+  ],
+  "tags": [
+    "civic-audit",
+    "san-diego",
+    "campaign-finance",
+    "cross-registry",
+    "procurement"
+  ],
+  "links": [
+    {
+      "to": "n_01m9h2ya3w0fpac0vt2jmfevq6",
+      "rel": "related",
+      "note": "Cross-matches the same pinned Ariba vendor ledger against 2018-2021 Form 460 filings."
+    }
+  ],
+  "run": {
+    "cmd": [
+      "python3",
+      "-I",
+      "/work/run.py"
+    ],
+    "image": "python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64"
+  },
+  "artifactMeta": {
+    "primaryMediaType": "application/json",
+    "codePath": "run.py",
+    "plotUri": "contributions-vs-awards.svg",
+    "handoff": {
+      "target": "uri:sandiego-datasd:election_committees_2018_2021_x_contracts",
+      "cheapestTest": "Pull 2022-2026 Form 460 bulk filings from San Diego City Clerk NetFile / CA-PRR and re-run this script with California SOS corporate-officer linkage.",
+      "killCondition": "Updated 2022-2026 filings and subsidiary linkage either reveal direct ECCO violations or confirm zero municipal pay-to-play overlap beyond baseline employer giving.",
+      "status": "ready"
+    }
+  },
+  "meta": {
+    "totalCfRows": 29997,
+    "totalCfScheduleACRows": 27313,
+    "totalCfScheduleACUsd": 29596117.43,
+    "uniqueNormalizedVendors": 861,
+    "matchedVendorCount": 54,
+    "matchedCommercialCount": 45,
+    "matchedNonprofitOrPublicCount": 9,
+    "matchedTotalUsd": 138812.04,
+    "preAwardTotalUsd": 117234.96,
+    "preAwardWithin365dTotalUsd": 18718.91,
+    "directOrgTxnCount": 8,
+    "directOrgTotalUsd": 37500.0,
+    "directOrgToMunicipalCandidateCount": 0,
+    "directOrgToBallotOrPacUsd": 30000.0,
+    "directOrgToStateOrCountyCandidateUsd": 7500.0,
+    "portfolioMedianRatio": 1.12,
+    "openDataGapYears": "2022-2026",
+    "resultJsonSha256": "5a56354f5578ba4bd58556755b71048b02bdf89d848fc16eb7b5718f0b055a1e",
+    "chartSvgSha256": "c0f21ad459ce31fb1765993c1a7d53f306fba43964e00efd86094bb71d685887"
+  }
+}
