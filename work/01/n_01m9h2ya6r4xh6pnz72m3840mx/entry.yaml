@@ -1,0 +1,73 @@
+{
+  "id": "n_01m9h2ya6r4xh6pnz72m3840mx",
+  "parent": "san-diego-audit",
+  "kind": "result",
+  "title": "San Diego concurrent contract stacking below the $3M City Council approval cap (99 vendors, $586.66M peak concurrent value, 30.55x discontinuity)",
+  "shortLabel": "$3M threshold stacking",
+  "claimedState": "supported",
+  "scope": {
+    "unit": "ariba_parent_contracts",
+    "checked": 1552,
+    "total": 1552,
+    "populationId": "san-diego-goods-and-services-contract-spend",
+    "disjoint": true
+  },
+  "targets": [
+    "uri:sandiego-datasd:goods_and_services_threshold_bunching"
+  ],
+  "tags": [
+    "civic-audit",
+    "san-diego",
+    "procurement",
+    "threshold-bunching",
+    "contract-splitting"
+  ],
+  "links": [
+    {
+      "to": "n_01m9h2ya3w0fpac0vt2jmfevq6",
+      "rel": "related",
+      "note": "Analyzes SDMC 22.3208 $3M threshold stacking on the same pinned Ariba ledger."
+    }
+  ],
+  "run": {
+    "cmd": [
+      "python3",
+      "-I",
+      "/work/run.py"
+    ],
+    "image": "python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64"
+  },
+  "artifactMeta": {
+    "primaryMediaType": "application/json",
+    "codePath": "run.py",
+    "plotUri": "threshold-bunching.svg",
+    "handoff": {
+      "target": "uri:sandiego-datasd:goods_and_services_threshold_bunching",
+      "cheapestTest": "Request sourcing files for single-department concurrent $3M stacks (Tevora C1909/C2205/C2207/C2212, Brightview C2884/C2897/C3013, J A Momaney C2346/C2718/C2857, SHI C1468/C1515/C2403) under CA-PRR.",
+      "killCondition": "All concurrent single-department $3M stacks are documented as independent competitive solicitations for non-overlapping districts, software OEMs, or council-approved cooperative contracts.",
+      "status": "ready"
+    }
+  },
+  "meta": {
+    "totalContracts": 1552,
+    "thresholdUsd": 3000000,
+    "exact3MCount": 299,
+    "exact3MSharePct": 19.27,
+    "exact3MAuthorizedUsd": 897000000.0,
+    "bin25to30Count": 336,
+    "bin30to35Count": 11,
+    "cliff3MRatio": 30.55,
+    "cliff3MBinomLog10P": -84.17,
+    "placebo2MRatio": 1.14,
+    "placebo4MRatio": 1.0,
+    "concurrentStackerVendors": 99,
+    "sameDeptConcurrentVendors": 55,
+    "sequentialOnlyVendorsExcluded": 32,
+    "concurrentPeakSumUsd": 586655066.19,
+    "sameDeptPeakSumUsd": 289173162.69,
+    "exact3MOverrunContracts": 5,
+    "exact3MOverrunTotalUsd": 3914852.62,
+    "resultJsonSha256": "04a678336ef29bb3b2c4c0c5088fd312eb4f8be1c16774c56640e1dae4a40867",
+    "chartSvgSha256": "05f7d30ea25948d13f6db80cdac209369a5b17fd2f38b33cbe4966cd7c5a0363"
+  }
+}
