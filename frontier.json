@@ -1,0 +1,12 @@
+{
+  "slug": "san-diego-audit",
+  "nodeId": "san-diego-audit",
+  "title": "San Diego spending audit",
+  "shortLabel": "San Diego audit",
+  "question": "Where does San Diego's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-san-diego-audit",
+  "benchmarkToolsSha": null
+}
